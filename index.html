@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="See U Morning — handmade Chinese breakfast and dumplings in Frisco, TX. Fresh jianbing, wontons, dumplings, and more. Open Tue–Sun from 7:30 AM.">
+  <title>See U Morning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="assets/dumpling.png">
+  <link rel="apple-touch-icon" href="assets/dumpling.png">
+</head>
+<body>
+
+  <!-- ─── Nav ──────────────────────────────────────── -->
+  <nav id="nav">
+    <a href="#hero" class="nav__brand">See U Morning</a>
+    <a href="#visit" class="nav__link">Find Us</a>
+  </nav>
+
+  <!-- ─── Hero ─────────────────────────────────────── -->
+  <section id="hero">
+    <div class="hero__media">
+      <img
+        src="assets/images/hero.jpg"
+        alt="Freshly steamed Chinese buns at a morning food stall"
+        class="hero__image"
+        loading="eager"
+        fetchpriority="high"
+      >
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content">
+      <p class="label hero__label">早点见 · Chinese Breakfast · Frisco, TX</p>
+      <h1 class="hero__h1">Morning starts<br>here.</h1>
+      <p class="hero__sub">Handmade dumplings, jianbing, wontons, and traditional Chinese breakfast — made to order every morning.</p>
+      <a href="#menu" class="btn">View the Menu</a>
+    </div>
+  </section>
+
+  <!-- ─── Story ────────────────────────────────────── -->
+  <section id="story">
+    <div class="story__text">
+      <p class="label story__label reveal" data-delay="0">Handmade · 纯手工制作</p>
+      <h2 class="story__h2 reveal" data-delay="80">Made by hand,<br>every morning.</h2>
+      <div class="story__body reveal" data-delay="160">
+        <p>Everything at See U Morning is made from scratch — the dough folded, the fillings prepared, the dumplings crimped one by one before the doors open.</p>
+        <p>We make traditional Chinese breakfast the way it was meant to be: fresh, honest, and worth the wait.</p>
+      </div>
+      <p class="story__detail reveal" data-delay="240">Open Tue – Sun &nbsp;·&nbsp; 7:30 AM – 5 PM</p>
+    </div>
+    <div class="story__image-wrap">
+      <img
+        src="assets/images/story.jpg"
+        alt="Hands carefully crafting a dumpling"
+        class="story__image"
+        loading="lazy"
+      >
+    </div>
+  </section>
+
+  <!-- ─── Menu Divider ──────────────────────────────── -->
+  <section id="menu-divider">
+    <img
+      src="assets/images/menu-divider.jpg"
+      alt="Freshly made xiao long bao in a bamboo steamer"
+      class="menu-divider__image"
+      loading="lazy"
+    >
+    <div class="menu-divider__overlay"></div>
+    <div class="menu-divider__content reveal" data-delay="0">
+      <p class="label menu-divider__label">Our Menu</p>
+      <h2 class="menu-divider__h2">
+        What we make
+        <span class="menu-divider__chinese">菜 单</span>
+      </h2>
+    </div>
+  </section>
+
+  <!-- ─── Menu ──────────────────────────────────────── -->
+  <section id="menu">
+    <div class="menu__grid">
+
+      <!-- Dumplings -->
+      <div class="menu__category reveal" data-delay="0">
+        <div class="menu__category-header">
+          <span class="menu__category-en">Dumplings</span>
+          <span class="menu__category-zh label">水饺</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Pork &amp; Onion Dumplings</div>
+            <div class="menu__item-desc">鲜肉大葱水饺</div>
+          </div>
+          <span class="menu__item-price">$11.98</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Beef &amp; Onion Dumplings</div>
+            <div class="menu__item-desc">牛肉大葱水饺</div>
+          </div>
+          <span class="menu__item-price">$11.98</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Three Flavor Dumplings</div>
+            <div class="menu__item-desc">三鲜水饺 — chive / egg / vermicelli</div>
+          </div>
+          <span class="menu__item-price">$11.98</span>
+        </div>
+      </div>
+
+      <!-- Wontons -->
+      <div class="menu__category reveal" data-delay="80">
+        <div class="menu__category-header">
+          <span class="menu__category-en">Wontons</span>
+          <span class="menu__category-zh label">馄饨</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Shrimp Pork Wonton</div>
+            <div class="menu__item-desc">鲜肉虾仁馄饨</div>
+          </div>
+          <span class="menu__item-price">$9.98</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Pork &amp; Green Onion Wonton</div>
+            <div class="menu__item-desc">鲜肉大葱馄饨</div>
+          </div>
+          <span class="menu__item-price">$8.98</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Spicy Chili Wonton</div>
+            <div class="menu__item-desc">红油抄手</div>
+          </div>
+          <span class="menu__item-price">$8.98</span>
+        </div>
+      </div>
+
+      <!-- Chinese Crepe -->
+      <div class="menu__category reveal" data-delay="0">
+        <div class="menu__category-header">
+          <span class="menu__category-en">Chinese Crepe</span>
+          <span class="menu__category-zh label">煎饼果子</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Jianbing</div>
+            <div class="menu__item-desc">煎饼果子 — egg / sausage / cilantro / crispy cracker</div>
+          </div>
+          <span class="menu__item-price">$6.98</span>
+        </div>
+        <div class="menu__addon">Add-ons +$1.50: sausage · spam · fried dough · spicy gluten snack</div>
+        <div class="menu__item menu__item--spaced">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Vegetarian Jianbing</div>
+            <div class="menu__item-desc">素煎饼果子 — egg / cilantro / crispy cracker / lettuce</div>
+          </div>
+          <span class="menu__item-price">$5.98</span>
+        </div>
+      </div>
+
+      <!-- Fried Dough -->
+      <div class="menu__category reveal" data-delay="80">
+        <div class="menu__category-header">
+          <span class="menu__category-en">Fried Dough</span>
+          <span class="menu__category-zh label">油条</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Classic Fried Dough Stick</div>
+            <div class="menu__item-desc">纯手工油条</div>
+          </div>
+          <span class="menu__item-price">$2.98</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Black Sesame Fried Dough Stick</div>
+            <div class="menu__item-desc">黑芝麻油条</div>
+          </div>
+          <span class="menu__item-price">$2.98</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Egg-Stuffed Fried Dough Stick</div>
+            <div class="menu__item-desc">灌蛋油条</div>
+          </div>
+          <span class="menu__item-price">$3.98</span>
+        </div>
+      </div>
+
+      <!-- Soy Milk & Drinks -->
+      <div class="menu__category reveal" data-delay="0">
+        <div class="menu__category-header">
+          <span class="menu__category-en">Soy Milk &amp; Drinks</span>
+          <span class="menu__category-zh label">浆&amp;饮品</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Traditional Soy Milk</div>
+            <div class="menu__item-desc">手工原味冷豆浆</div>
+          </div>
+          <span class="menu__item-price">$2.98</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Herbal Soy Milk</div>
+            <div class="menu__item-desc">手工滋补豆浆 — red date / goji / peanut</div>
+          </div>
+          <span class="menu__item-price">$3.98</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Soy Milk Latte</div>
+            <div class="menu__item-desc">豆浆拿铁</div>
+          </div>
+          <span class="menu__item-price">$3.98</span>
+        </div>
+      </div>
+
+      <!-- Soup -->
+      <div class="menu__category reveal" data-delay="80">
+        <div class="menu__category-header">
+          <span class="menu__category-en">Soup</span>
+          <span class="menu__category-zh label">汤</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Mala Tofu Pudding</div>
+            <div class="menu__item-desc">麻辣豆腐脑</div>
+          </div>
+          <span class="menu__item-price">$6.98</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Seaweed Egg Soup</div>
+            <div class="menu__item-desc">咸豆浆 — seaweed / egg / green onion / cilantro</div>
+          </div>
+          <span class="menu__item-price">$6.98</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Savory Tofu Pudding</div>
+            <div class="menu__item-desc">豆腐脑 咸 — wood ear / egg / wheat gluten / cilantro · spicy or mild</div>
+          </div>
+          <span class="menu__item-price">$6.98</span>
+        </div>
+      </div>
+
+      <!-- Buns & Steamed Breads -->
+      <div class="menu__category reveal" data-delay="0">
+        <div class="menu__category-header">
+          <span class="menu__category-en">Buns &amp; Steamed Breads</span>
+          <span class="menu__category-zh label">包子 · 面食</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Signature Pork Bun</div>
+            <div class="menu__item-desc">招牌鲜肉包</div>
+          </div>
+          <span class="menu__item-price">$13.98</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Mushroom Pork Bun</div>
+            <div class="menu__item-desc">香菇蓋肉包</div>
+          </div>
+          <span class="menu__item-price">$13.98</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Jumbo Mantou</div>
+            <div class="menu__item-desc">大馒头</div>
+          </div>
+          <span class="menu__item-price">$4.98</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Jumbo Mahua</div>
+            <div class="menu__item-desc">大麻花</div>
+          </div>
+          <span class="menu__item-price">$3.98</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">HuaJuan</div>
+            <div class="menu__item-desc">花卷</div>
+          </div>
+          <span class="menu__item-price">$6.98</span>
+        </div>
+      </div>
+
+      <!-- Snacks & Cold Dishes -->
+      <div class="menu__category reveal" data-delay="80">
+        <div class="menu__category-header">
+          <span class="menu__category-en">Snacks &amp; Cold Dishes</span>
+          <span class="menu__category-zh label">小吃 · 凉菜</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Tea-flavored Egg</div>
+            <div class="menu__item-desc">茶叶蛋</div>
+          </div>
+          <span class="menu__item-price">$1.50</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Sesame Flatbread</div>
+            <div class="menu__item-desc">烤芝麻烧饼</div>
+          </div>
+          <span class="menu__item-price">$1.98</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Sesame Ball</div>
+            <div class="menu__item-desc">麻球</div>
+          </div>
+          <span class="menu__item-price">$1.50</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Seaweed Salad</div>
+            <div class="menu__item-desc">凉拌海带丝 — mild spicy</div>
+          </div>
+          <span class="menu__item-price">$4.98</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Cucumber Salad</div>
+            <div class="menu__item-desc">凉拌黄瓜 — mild spicy</div>
+          </div>
+          <span class="menu__item-price">$4.98</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Black Fungus</div>
+            <div class="menu__item-desc">凉拌木耳 — mild spicy</div>
+          </div>
+          <span class="menu__item-price">$4.98</span>
+        </div>
+        <div class="menu__item">
+          <div class="menu__item-info">
+            <div class="menu__item-name">Crunchy Greens</div>
+            <div class="menu__item-desc">爽脆贡菜 — mild spicy</div>
+          </div>
+          <span class="menu__item-price">$5.98</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── Reviews ───────────────────────────────────── -->
+  <section id="reviews">
+    <div class="reviews__inner">
+      <div class="reviews__header reveal" data-delay="0">
+        <p class="label">What people say</p>
+        <h2 class="reviews__h2">Frisco's favourite<br>morning stop.</h2>
+      </div>
+      <div class="reviews__grid">
+        <div class="review reveal" data-delay="0">
+          <div class="review__stars">★★★★★</div>
+          <p class="review__quote">"Amazing experience! The owner was so hospitable and welcoming. I'll definitely be back!"</p>
+          <p class="review__author">Michelle S. &nbsp;·&nbsp; Google</p>
+        </div>
+        <div class="review reveal" data-delay="80">
+          <div class="review__stars">★★★★★</div>
+          <p class="review__quote">"I LOVE THIS PLACE. Their jianbing is amazing and youtiao is homemade. 100% best place for Chinese breakfast!"</p>
+          <p class="review__author">Michael Hsu &nbsp;·&nbsp; Local Guide</p>
+        </div>
+        <div class="review reveal" data-delay="160">
+          <div class="review__stars">★★★★★</div>
+          <p class="review__quote">"Tasty new Chinese breakfast spot filling a void in Frisco! Their jianbing is better than elsewhere and will keep me coming for more."</p>
+          <p class="review__author">NotJamesD &nbsp;·&nbsp; Local Guide</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Visit ─────────────────────────────────────── -->
+  <section id="visit">
+    <div class="visit__inner">
+      <div class="visit__header reveal" data-delay="0">
+        <p class="label">Come find us</p>
+        <h2 class="visit__h2">9244 Prestmont Pl,<br>Frisco, TX.</h2>
+      </div>
+      <div class="visit__layout">
+        <div class="visit__info">
+          <div class="visit__info-block reveal" data-delay="0">
+            <p class="visit__info-label">Hours</p>
+            <dl class="visit__hours-grid">
+              <dt>Tue – Sun</dt>
+              <dd>7:30 AM – 5 PM</dd>
+              <dt>Monday</dt>
+              <dd>Closed</dd>
+            </dl>
+          </div>
+          <div class="visit__info-block reveal" data-delay="80">
+            <p class="visit__info-label">Address</p>
+            <p class="visit__info-value">9244 Prestmont Pl Ste 208<br>Frisco, TX 75035</p>
+          </div>
+          <div class="visit__info-block reveal" data-delay="160">
+            <p class="visit__info-label">Phone</p>
+            <p class="visit__info-value">
+              <a href="tel:+12144077278">214-407-7278</a>
+            </p>
+          </div>
+        </div>
+        <div class="visit__map reveal" data-delay="80">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d846.3531765435828!2d-96.8025773!3d33.1117547!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864c3d00241581dd%3A0x1c3a3524179c330a!2sSee%20U%20Morning!5e1!3m2!1sen!2sus!4v1779943139143!5m2!1sen!2sus"
+            width="400"
+            height="300"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="See U Morning on Google Maps"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Footer ────────────────────────────────────── -->
+  <footer>
+    <div class="footer__inner">
+      <p class="footer__brand">See U Morning</p>
+      <p class="footer__meta">
+        9244 Prestmont Pl Ste 208, Frisco, TX 75035 &nbsp;·&nbsp;
+        <a href="tel:+12144077278">214-407-7278</a> &nbsp;·&nbsp;
+        Tue – Sun 7:30 AM – 5 PM
+      </p>
+      <hr class="footer__divider">
+      <p class="footer__credits">
+        Photography by
+        <a href="https://www.pexels.com/photo/steamed-buns-at-market-6440094/" target="_blank" rel="noopener">Mackenzie Ryder</a>,
+        <a href="https://www.pexels.com/photo/a-person-holding-a-dumpling-14698648/" target="_blank" rel="noopener">Sean Connery</a>, and
+        <a href="https://www.pexels.com/photo/steamed-dumplings-in-the-bamboo-steamer-6752827/" target="_blank" rel="noopener">Jonas F</a>
+        on <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a>.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

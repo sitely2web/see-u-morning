@@ -1,0 +1,40 @@
+:root {
+  /* Colour */
+  --c-bg:        #F7F4EE;
+  --c-surface:   #FFFFFF;
+  --c-linen:     #EDE8DE;
+  --c-gold:      #C9A465;
+  --c-gold-dark: #A8844A;
+  --c-text:      #3A3228;
+  --c-dark:      #1C1912;
+  --c-muted:     #7A6E62;
+  --c-border:    #D8D0C4;
+
+  /* Typography */
+  --f-display: 'Playfair Display', Georgia, serif;
+  --f-body:    'DM Sans', system-ui, sans-serif;
+
+  /* Spacing */
+  --sp-1:  4px;
+  --sp-2:  8px;
+  --sp-3:  16px;
+  --sp-4:  24px;
+  --sp-5:  32px;
+  --sp-6:  48px;
+  --sp-7:  64px;
+  --sp-8:  96px;
+  --sp-9:  128px;
+
+  /* Section padding */
+  --section-pad: var(--sp-8);
+
+  /* Motion */
+  --ease-out:    cubic-bezier(0.25, 0, 0, 1);
+  --dur-default: 500ms;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --section-pad: var(--sp-7);
+  }
+}

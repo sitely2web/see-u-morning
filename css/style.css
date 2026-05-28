@@ -101,6 +101,12 @@ body {
   color: var(--c-dark);
 }
 
+.nav__links {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-5);
+}
+
 .nav__link {
   font-family: var(--f-body);
   font-size: 13px;
